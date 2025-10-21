@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="./assets/img/logo-restaurante.png">
+
+    <link rel="stylesheet" href="./assets/css/carta.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <title>Checa's Restaurante</title>
+</head>
+<body>
+    <div class="grid-layout">
+        <div class="caja c1">
+            <div class="c1_contenido">
+                <a href="index.html" class="logo_foto">
+                    <img src="./assets/img/logo-restaurante.png" alt="Logo Checa's Restaurante" width="150px">
+                </a>   
+                <ul>
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="carta.html" class="activo">CARTA</a></li>
+                    <li><a href="menu-del-dia.html">MENU DEL DIA</a></li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="caja c2">
+            <h1>NUESTRA CARTA</h1>
+            <div class="c2_contenido">
+                <h3>ENTRANTES</h3>
+                <div class="separador"></div>
+                    <p>Chopitos con salsa alioli 12€</p>
+                    <p>Croquetas caseras de jamón 7,50€ / 12€</p>
+                    <p>Calamares a la romana 9€</p>
+                    <p>Torreznos con patatas revolconas 7,50€</p>
+                    <p>Patatas con salsa brava y alioli 6,50€</p>
+                    <p>Tabla de ibéricos 15€</p>
+                    <p>Tabla de quesos variados 12€</p>
+                    <p>Pulpo a la gallega con patatas 12,50€</p>
+                    <p>Oreja a la plancha 6€</p>
+                <h3>PRINCIPALES</h3>
+                <div class="separador"></div>
+                    <p>Lubina entera frita marinada 30€</p>
+                    <p>Salmon al horno con patatas 20€</p>
+                    <p>Bacalao a la parrilla con alioli 25€</p>
+                    <p>Entrecot de buey a la parrilla 28€</p>
+                    <p>Solomillo de cerdo con salsa de champiñones 22€</p>
+                    <p>Pollo asado con patatas 15€</p>
+                    <p>Hamburguesa gourmet con queso cheddar y bacon 12€</p>
+                    <p>Ensalada César con pollo 10€</p>
+                    <p>Paella mixta (mínimo 2 personas) 18€ por persona</p>
+                    <p>Fideuá de marisco (mínimo 2 personas) 20€ por persona</p>
+                <h3>POSTRES</h3>
+                <div class="separador"></div>
+                    <p>Tarta de queso casera 6€</p>
+                    <p>Brownie con helado de vainilla 7€</p>
+                    <p>Flan casero con nata 5€</p>
+                    <p>Helado variado (3 bolas) 5€</p>
+                    <p>Fruta del tiempo 4€</p>
+                    <p>Coulant de chocolate con helado 7€</p>
+                    <p>Churros con chocolate 5€</p>
+            </div>
+        </div>
+
+        <div class="caja c3">
+            <div class="c3_contenido">
+                <div class="contenido_iconos_c3">
+                    <a href="index.html">
+                        <img src="./assets/img/logo-restaurante.png" alt="Logo Checa's Restaurante" width="150px">
+                    </a>
+                    <ul class="redes">
+                        <li><a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.tiktok.com" target="_blank"><i class="fa-brands fa-tiktok"></i></a></li>
+                        <li><a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a></li>
+                    </ul>
+                    <ul class="contacto">
+                        <li><a href="mailto:info@checasrestaurante.com" target="_blank"><i class="fa-solid fa-envelope"></i>info@checasburger.com</a></li>
+                        <li><a href="https://wa.me/34666666666" target="_blank"><i class="fa-brands fa-whatsapp"></i> +34 666 666 666</a></li>
+                        <li><a href="https://www.google.com/maps" target="_blank"><i class="fa-solid fa-location-dot"></i> Calle Inventada 33, Madrid, 22022</a></li>
+                    </ul>
+                </div>
+                <h4>©2025 Checa's Restaurante. Todos los derechos reservados.</h4>
+                <a href="https://checasweb.com" target="_blank" class="web">Desarrollado por Checasweb</a>
+            </div>
+        </div>
+    </div>
+    <a href="#" class="btn_subir">
+        <i class="fa-solid fa-chevron-up"></i>
+    </a>
+</body>
+<script>
+  //Boton subir
+  const btnSubir = document.querySelector('.btn_subir');
+  
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 200) {
+      btnSubir.classList.add('visible');
+    } else {
+      btnSubir.classList.remove('visible');
+    }
+  });
+</script>
+</html>
